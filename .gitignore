@@ -8,7 +8,6 @@ outputs/
 *.npz
 *.log
 
-!/raw/amazon_electronics_computers.npz
 !/processed/Amazon-Computers/features_model.npz
 !/processed/Amazon-Computers/adjacency.npz
 !/processed/Amazon-Computers/structure_coordinates.npy
