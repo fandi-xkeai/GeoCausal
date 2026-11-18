@@ -1,0 +1,25 @@
+{
+  "model_seed_base": 42,
+  "datasets": {
+    "computers": {"name": "Amazon-Computers", "version_prefix": "amazon", "strengths": {"L": 2, "M": 3, "H": 4}, "lambda_m": 0.75},
+    "photo": {"name": "Amazon-Photo", "version_prefix": "amazon_photo", "strengths": {"L": 2, "M": 3, "H": 4}, "lambda_m": 0.75},
+    "flickr": {"name": "Flickr", "version_prefix": "flickr", "strengths": {"L": 3, "M": 4, "H": 5}, "lambda_m": 0.01}
+  },
+  "training": {
+    "epochs": 300,
+    "eval_every": 10,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "support_per_group": 256,
+    "ufgw_alpha": 0.8,
+    "ufgw_rho": 0.01,
+    "ufgw_eps": 0.001,
+    "factual_warmup_epochs": 10,
+    "eta_ramp_epochs": 20,
+    "ufgw_every": 2,
+    "plan_lr": 0.05,
+    "plan_steps": 60,
+    "plan_tol": 1e-7,
+    "selection_metric": "val_pehe"
+  }
+}

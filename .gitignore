@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+outputs/
+*.pt
+*.npy
+*.npz
+*.log
+
+!/raw/amazon_electronics_computers.npz
+!/processed/Amazon-Computers/features_model.npz
+!/processed/Amazon-Computers/adjacency.npz
+!/processed/Amazon-Computers/structure_coordinates.npy
+!/semisynthetic/amazon_geo_strength_v1_k3/Amazon-Computers/fixed_mechanism.npz
+!/semisynthetic/amazon_geo_strength_v1_k3/Amazon-Computers/replicate_0.npz
